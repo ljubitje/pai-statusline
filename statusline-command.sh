@@ -1280,10 +1280,8 @@ fi
 # prominence); then LEARN+STATE, model-state, then quote.
 emit_extras() {
     [ -n "$doctor_line" ] && printf '%s\n' "$doctor_line"
-    [ -n "$line3" ] && printf '%s\n' "$line3"
+    # Not emitted (principal, 2026-12-23): line3 (🧠 ratings + STATE), memhealth_line (🧠), ctxbudget_line (📦).
     [ -n "$modelstate_line" ] && printf '%s\n' "$modelstate_line"
-    [ -n "$memhealth_line" ] && printf '%s\n' "$memhealth_line"
-    [ -n "$ctxbudget_line" ] && printf '%s\n' "$ctxbudget_line"
     [ -n "$quote_line" ] && printf '%s\n' "$quote_line"
 }
 
